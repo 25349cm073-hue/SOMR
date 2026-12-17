@@ -4,8 +4,7 @@
 // Backend API Connection
 // ==========================================
 
-const API_BASE = "http://127.0.0.1:8000";
-
+const API_BASE = "https://somr-backend.onrender.com";
 // HTML Elements
 const connectionStatus = document.getElementById("connection-status");
 const totalRecordsElement = document.getElementById("total-records");
