@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOMR | Intelligent Memory System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="logo">
+                <span class="logo-icon">S</span>
+                <div>
+                    <h2>SOMR</h2>
+                    <small>INTELLIGENT MEMORY</small>
+                </div>
+            </div>
+
+            <nav>
+                <a href="#overview" class="active">◈ Dashboard</a>
+                <a href="#computer">▣ Computer Core</a>
+                <a href="#analysis">⌘ Data Analysis</a>
+                <a href="#memory">▤ Memory Classification</a>
+                <a href="#monitoring">◉ Memory Monitoring</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <span class="status-dot"></span>
+                Backend Connection
+                <small id="connection-status">Checking...</small>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <h1>Intelligent Memory Dashboard</h1>
+                    <p>Self-Organizing Memory Representation System</p>
+                </div>
+
+                <div class="system-status">
+                    <span class="status-dot"></span>
+                    SYSTEM ONLINE
+                </div>
+            </header>
+
+            <!-- OVERVIEW -->
+            <section id="overview" class="overview">
+                <div class="welcome">
+                    <span class="eyebrow">SOMR CORE ENVIRONMENT</span>
+                    <h2>Understand how data lives inside a computer.</h2>
+                    <p>
+                        Analyze data, observe memory behavior and visualize
+                        the SOMR processing workflow.
+                    </p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span>Total Records</span>
+                        <h2 id="total-records">--</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>RAM Usage</span>
+                        <h2 id="ram-usage">--</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Memory Categories</span>
+                        <h2 id="memory-categories">3</h2>
+                    </div>
+                </div>
+            </section>
+
+            <!-- COMPUTER VISUALIZATION -->
+            <section id="computer" class="panel computer-panel">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">LIVE VISUALIZATION</span>
+                        <h2>Inside the Computer</h2>
+                    </div>
+                    <span class="live-label">● LIVE SIMULATION</span>
+                </div>
+
+                <div id="computer-scene">
+                    <div class="core-orbit orbit-one"></div>
+                    <div class="core-orbit orbit-two"></div>
+
+                    <div class="computer-core">
+                        <div class="core-symbol">S</div>
+                        <h2>SOMR CORE</h2>
+                        <span>MEMORY INTELLIGENCE</span>
+                    </div>
+
+                    <div class="component cpu">CPU<br><small>Processing</small></div>
+                    <div class="component ram">RAM<br><small>Memory</small></div>
+                    <div class="component storage">STORAGE<br><small>Database</small></div>
+
+                    <div class="data-particle particle-one"></div>
+                    <div class="data-particle particle-two"></div>
+                    <div class="data-particle particle-three"></div>
+                </div>
+
+                <p class="visualization-note">
+                    Conceptual visualization of software processing.
+                    Hardware activity is not directly measured by this animation.
+                </p>
+            </section>
+
+            <!-- DATA ANALYSIS -->
+            <section id="analysis" class="panel">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">INPUT ENVIRONMENT</span>
+                        <h2>Data Analysis</h2>
+                    </div>
+                </div>
+
+                <div class="input-grid">
+                    <div class="input-card">
+                        <h3>Text Analysis</h3>
+                        <textarea id="text-input"
+                            placeholder="Enter text to analyze..."></textarea>
+                        <button id="analyze-text">Analyze Text</button>
+                    </div>
+
+                    <div class="input-card">
+                        <h3>Image Analysis</h3>
+                        <input type="file" id="image-file" accept="image/*">
+                        <button id="analyze-image">Analyze Image</button>
+                    </div>
+
+                    <div class="input-card">
+                        <h3>Audio Analysis</h3>
+                        <input type="file" id="audio-file" accept="audio/wav">
+                        <button id="analyze-audio">Analyze Audio</button>
+                    </div>
+
+                    <div class="input-card">
+                        <h3>Video Analysis</h3>
+                        <input type="file" id="video-file" accept="video/*">
+                        <button id="analyze-video">Analyze Video</button>
+                    </div>
+                </div>
+
+                <div id="analysis-result" class="result-panel">
+                    Analysis results will appear here.
+                </div>
+            </section>
+
+            <!-- MEMORY CLASSIFICATION -->
+            <section id="memory" class="panel">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">MEMORY INTELLIGENCE</span>
+                        <h2>Memory Classification</h2>
+                    </div>
+                </div>
+
+                <div class="memory-grid">
+                    <div class="memory-card hot">
+                        <h2>HOT</h2>
+                        <p>Frequently accessed data</p>
+                    </div>
+
+                    <div class="memory-card warm">
+                        <h2>WARM</h2>
+                        <p>Moderately accessed data</p>
+                    </div>
+
+                    <div class="memory-card cold">
+                        <h2>COLD</h2>
+                        <p>Less frequently accessed data</p>
+                    </div>
+                </div>
+
+                <div id="classification-records">
+                    Loading classifications...
+                </div>
+            </section>
+
+            <!-- MONITORING -->
+            <section id="monitoring" class="panel">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">SYSTEM MONITORING</span>
+                        <h2>Memory Monitor</h2>
+                    </div>
+                    <button id="refresh-monitor">Refresh</button>
+                </div>
+
+                <div id="monitor-details">
+                    Waiting for memory monitoring data...
+                </div>
+            </section>
+
+            <footer>
+                SOMR – Self-Organizing Memory Representation and Adaptive
+                Allocation System
+                <br>
+                <small>Research Prototype | Backend API Connected</small>
+            </footer>
+
+        </main>
+    </div>
+
+</body>
+</html>

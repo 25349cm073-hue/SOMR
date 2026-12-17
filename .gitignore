@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+*.sqlite3
+.env
+.DS_Store
+backend/test_audio.wav
+backend/test_image.png
+backend/test_video.mp4
+backend/database_updated.py
