@@ -51,12 +51,15 @@ app = FastAPI(
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=[
+        "https://somr-mindcore-001klr349.netlify.app",
+        "http://127.0.0.1:5500",
+        "http://localhost:5500"
+    ],
     allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"]
 )
-
 
 initialize_database()
 
