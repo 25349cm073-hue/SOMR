@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOMR | System Core</title><link rel="stylesheet" href="style.css?v=4"></head>
+<body><main class="module-wrap">
+<div class="module-top"><a href="index.html">← BACK TO COMMAND CENTER</a><span class="version-tag">SOMR v0.7</span></div>
+<header class="module-hero"><span class="eyebrow">PROCESSOR ARCHITECTURE</span><h1>Inside the System Core</h1><p>Explore how a computer coordinates instructions, performs operations, and moves data between processing and memory components.</p></header>
+
+<section class="module-section"><h2>Inside the System Core</h2>
+<div class="module-grid">
+<div class="module-card"><span class="tag">01 · INPUT</span><h3>Input / Data Source</h3><p>Text, image, audio, video, or a user request enters an application. The application represents it using data structures and bytes.</p></div>
+<div class="module-card"><span class="tag">02 · CONTROL</span><h3>Control Unit (CU)</h3><p>Coordinates instruction execution: fetches instructions, interprets them, and directs the required operations.</p></div>
+<div class="module-card"><span class="tag">03 · COMPUTE</span><h3>Arithmetic Logic Unit</h3><p>Performs arithmetic and logical operations such as addition, comparison, AND, OR, and shifts.</p></div>
+<div class="module-card"><span class="tag">04 · FAST STATE</span><h3>Registers & Accumulator</h3><p>Very small, fast storage locations inside the CPU. They hold values, addresses, and intermediate results during execution.</p></div>
+</div></section>
+<section class="module-section"><h2>Conceptual Processing Flow</h2>
+<div class="flow"><span>Application Data</span><b>→</b><span>CPU Instructions</span><b>→</b><span>Registers</span><b>→</b><span>ALU / CU</span><b>→</b><span>Result</span></div>
+<div class="module-grid">
+<div class="module-card"><h3>CPU</h3><p>Executes program instructions. CPU design and internal components vary by processor family.</p></div>
+<div class="module-card"><h3>RAM</h3><p>Holds active program code and data while applications are running. RAM is volatile.</p></div>
+<div class="module-card"><h3>Storage</h3><p>SSD/HDD keeps files when power is off. Data is loaded into memory when needed.</p></div>
+</div>
+<div class="note"><b>Accuracy note:</b> This is a conceptual learning model. SOMR's current backend does not read actual CPU registers, ALU signals, or cache contents.</div>
+</section>
+<footer class="note">SOMR educational prototype: visual routes explain computer architecture. Hardware-level register/cache activity is not directly measured by this website.</footer>
+</main></body></html>

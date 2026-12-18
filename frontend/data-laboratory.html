@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOMR | Data Laboratory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="script.js?v=3" defer></script>
+</head>
+<body>
+<div class="app-shell">
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-icon">S</div>
+      <div><strong>SOMR</strong><small>MEMORY INTELLIGENCE</small></div>
+    </div>
+
+    <div class="side-label">WORKSPACE</div>
+    <nav>
+      <a class="nav-link active" href="#overview">◈ <span>Command Center</span></a>
+      <a class="nav-link" href="system-core.html" target="_blank" rel="noopener noreferrer">⌘ <span>System Core ↗</span></a>
+      <a class="nav-link" href="memory-hierarchy.html" target="_blank" rel="noopener noreferrer">▤ <span>Memory Hierarchy ↗</span></a>
+      <a class="nav-link" href="data-laboratory.html" target="_blank" rel="noopener noreferrer">⌁ <span>Data Laboratory ↗</span></a>
+      <a class="nav-link" href="system-call-routing.html" target="_blank" rel="noopener noreferrer">⇄ <span>System Call Routing ↗</span></a>
+      <a class="nav-link" href="#monitoring">⌗ <span>Live Monitoring</span></a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="side-status"><span id="connection-status">Connecting...</span><i></i></div>
+      <small>SELF-ORGANIZING MEMORY SYSTEM</small>
+      <small>VERSION 0.7.0</small>
+    </div>
+  </aside>
+
+  <main class="main-content">
+
+    <header class="topbar">
+      <div>
+        <span class="eyebrow">INTELLIGENT COMPUTING PLATFORM</span>
+        <h2>Data Laboratory & System Overview</h2>
+      </div>
+      <div class="topbar-right">
+        <span class="live-indicator"><i></i> SYSTEM ACTIVE</span>
+        <span class="version-tag">SOMR v0.7</span>
+      </div>
+    </header>
+
+    <section id="overview" class="section">
+      <div class="hero">
+        <div class="hero-content">
+          <span class="eyebrow">NEXT-GENERATION MEMORY ANALYTICS</span>
+          <h1>Understand what happens<br> <span>inside your computer.</span></h1>
+          <p>Observe digital data, analyze its representation, and explore how memory behavior is organized and monitored.</p>
+          <div class="hero-actions">
+            <a href="#analysis" class="primary-action">Explore Data Laboratory ↗</a>
+            <a href="#hierarchy" class="secondary-action">View Memory Architecture</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-ring ring-a"></div>
+          <div class="hero-ring ring-b"></div>
+          <div class="hero-orb">SOMR</div>
+          <span class="hero-node node-a">DATA</span>
+          <span class="hero-node node-b">MEMORY</span>
+          <span class="hero-node node-c">ANALYSIS</span>
+        </div>
+      </div>
+
+      <div class="section-heading">
+        <div><span class="eyebrow">LIVE SYSTEM DATA</span><h2>Command Center</h2></div>
+        <span class="subtle-text">Updates from connected backend</span>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-icon">▤</span><span class="stat-label">TOTAL RECORDS</span>
+          <strong id="total-records">--</strong><small>Analyzed data records</small>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">◉</span><span class="stat-label">RAM USAGE</span>
+          <strong id="ram-usage">--</strong><small>System memory utilization</small>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">◈</span><span class="stat-label">MEMORY CLASSES</span>
+          <strong id="memory-categories">3</strong><small>HOT · WARM · COLD</small>
+        </div>
+      </div>
+    </section>
+
+    <section id="computer" class="section">
+      <div class="section-heading">
+        <div><span class="eyebrow">SYSTEM VISUALIZATION</span><h2>Inside the Computer</h2></div>
+        <span class="subtle-text">Conceptual system architecture</span>
+      </div>
+      <div class="computer-panel">
+        <div class="computer-scene" id="computer-scene">
+          <div class="scene-grid"></div>
+          <div class="core-orbit orbit-one"></div>
+          <div class="core-orbit orbit-two"></div>
+          <div class="computer-core"><span class="core-symbol">S</span><strong>SOMR CORE</strong><small>DATA INTELLIGENCE</small></div>
+          <div class="component cpu">CPU <small>PROCESSING</small></div>
+          <div class="component ram">RAM <small>ACTIVE DATA</small></div>
+          <div class="component storage">STORAGE <small>PERSISTENCE</small></div>
+          <div class="data-particle particle-one"></div>
+          <div class="data-particle particle-two"></div>
+          <div class="data-particle particle-three"></div>
+        </div>
+        <div class="scene-caption"><span><i></i> Processing layer</span><span><i></i> Memory layer</span><span><i></i> Storage layer</span></div>
+      </div>
+    </section>
+
+    <section id="hierarchy" class="section">
+      <div class="section-heading">
+        <div><span class="eyebrow">COMPUTER ARCHITECTURE</span><h2>Memory Hierarchy</h2></div>
+        <span class="subtle-text">Conceptual educational visualization</span>
+      </div>
+      <div class="hierarchy-panel">
+        <div class="hierarchy-intro">
+          <div><span class="eyebrow">STORAGE ARCHITECTURE</span><h3>From fastest access to long-term storage</h3></div>
+          <span class="architecture-tag">MEMORY MAP</span>
+        </div>
+        <div class="hierarchy-stack">
+          <div class="hierarchy-layer layer-register"><span class="layer-index">01</span><div><strong>CPU REGISTERS</strong><small>Immediate processor data</small></div><span class="layer-type">FASTEST</span></div>
+          <div class="hierarchy-layer layer-cache"><span class="layer-index">02</span><div><strong>CPU CACHE</strong><small>L1 · L2 · L3</small></div><span class="layer-type">VERY FAST</span></div>
+          <div class="hierarchy-layer layer-ram"><span class="layer-index">03</span><div><strong>RAM</strong><small>Active working memory</small></div><span class="layer-type">PRIMARY</span></div>
+          <div class="hierarchy-layer layer-virtual"><span class="layer-index">04</span><div><strong>VIRTUAL MEMORY</strong><small>OS-managed address space</small></div><span class="layer-type">VIRTUAL</span></div>
+          <div class="hierarchy-layer layer-storage"><span class="layer-index">05</span><div><strong>SSD / HDD</strong><small>Persistent data storage</small></div><span class="layer-type">STORAGE</span></div>
+        </div>
+        <div class="rom-note"><strong>ROM / FIRMWARE</strong><span>Non-volatile memory used to store firmware. Shown separately from the normal hierarchy path.</span></div>
+        <p class="hierarchy-disclaimer">This is an educational architecture visualization. It does not directly measure individual registers or CPU cache activity.</p>
+      </div>
+    </section>
+
+    <section id="analysis" class="section">
+      <div class="section-heading">
+        <div><span class="eyebrow">MULTI-MODAL INPUT ENGINE</span><h2>Data Laboratory</h2></div>
+        <span class="subtle-text">Submit data for analysis</span>
+      </div>
+      <div class="analysis-grid">
+        <div class="analysis-card">
+          <div class="analysis-card-head"><span class="analysis-icon">T</span><div><h3>Text Analysis</h3><small>Digital text representation</small></div></div>
+          <textarea id="text-input" placeholder="Enter text to analyze..."></textarea>
+          <button id="analyze-text" class="action-button">Analyze Text <span>→</span></button>
+        </div>
+        <div class="analysis-card">
+          <div class="analysis-card-head"><span class="analysis-icon">I</span><div><h3>Image Analysis</h3><small>Image metadata and pixels</small></div></div>
+          <label class="file-drop"><span>＋</span><strong>Select image file</strong><small>PNG · JPG · JPEG</small><input type="file" id="image-file" accept="image/*"></label>
+          <button id="analyze-image" class="action-button">Analyze Image <span>→</span></button>
+        </div>
+        <div class="analysis-card">
+          <div class="analysis-card-head"><span class="analysis-icon">A</span><div><h3>Audio Analysis</h3><small>Audio properties and samples</small></div></div>
+          <label class="file-drop"><span>＋</span><strong>Select audio file</strong><small>WAV format</small><input type="file" id="audio-file" accept="audio/*"></label>
+          <button id="analyze-audio" class="action-button">Analyze Audio <span>→</span></button>
+        </div>
+        <div class="analysis-card">
+          <div class="analysis-card-head"><span class="analysis-icon">V</span><div><h3>Video Analysis</h3><small>Video metadata and frame estimates</small></div></div>
+          <label class="file-drop"><span>＋</span><strong>Select video file</strong><small>MP4 · AVI · MOV</small><input type="file" id="video-file" accept="video/*"></label>
+          <button id="analyze-video" class="action-button">Analyze Video <span>→</span></button>
+        </div>
+      </div>
+      <div class="result-panel">
+        <div class="result-header"><div><span class="eyebrow">ANALYSIS OUTPUT</span><h3>Result Console</h3></div><span class="console-status">● READY</span></div>
+        <pre id="analysis-result">Waiting for data input...</pre>
+      </div>
+    </section>
+
+    <section id="memory" class="section">
+      <div class="section-heading">
+        <div><span class="eyebrow">ACCESS PATTERN INTELLIGENCE</span><h2>Memory Classification</h2></div>
+        <span class="subtle-text">Software-level logical categories</span>
+      </div>
+      <div class="memory-grid">
+        <div class="memory-card hot"><span class="memory-indicator"></span><span class="memory-label">HIGH ACCESS FREQUENCY</span><h2>--</h2><strong>HOT MEMORY</strong><small>Frequently accessed records</small></div>
+        <div class="memory-card warm"><span class="memory-indicator"></span><span class="memory-label">MODERATE ACCESS</span><h2>--</h2><strong>WARM MEMORY</strong><small>Occasionally accessed records</small></div>
+        <div class="memory-card cold"><span class="memory-indicator"></span><span class="memory-label">LOW ACCESS FREQUENCY</span><h2>--</h2><strong>COLD MEMORY</strong><small>Less frequently accessed records</small></div>
+      </div>
+      <div class="table-panel"><div class="table-heading"><h3>Classification Records</h3><span>Backend records</span></div><div id="classification-records">Loading classification data...</div></div>
+    </section>
+
+    <section id="monitoring" class="section">
+      <div class="section-heading">
+        <div><span class="eyebrow">SYSTEM RESOURCE OBSERVATION</span><h2>Live Monitoring</h2></div>
+        <button id="refresh-monitor" class="secondary-action">↻ Refresh System</button>
+      </div>
+      <div class="monitor-panel">
+        <div class="monitor-heading"><div><span class="eyebrow">RESOURCE SNAPSHOT</span><h3>System Memory Monitor</h3></div><span class="live-indicator"><i></i> LIVE DATA</span></div>
+        <pre id="monitor-details">Waiting for monitoring data...</pre>
+      </div>
+    </section>
+
+    <footer><strong>SOMR</strong> — Self-Organizing Memory Representation and Adaptive Allocation System <span>Research Prototype · v0.7.0</span></footer>
+  </main>
+</div>
+</body>
+</html>

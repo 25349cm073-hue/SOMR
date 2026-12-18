@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOMR | Memory Hierarchy</title><link rel="stylesheet" href="style.css?v=4"></head>
+<body><main class="module-wrap">
+<div class="module-top"><a href="index.html">← BACK TO COMMAND CENTER</a><span class="version-tag">SOMR v0.7</span></div>
+<header class="module-hero"><span class="eyebrow">COMPUTER MEMORY ARCHITECTURE</span><h1>Memory Hierarchy Routing</h1><p>Understand the roles of registers, CPU cache, RAM, virtual memory, and persistent storage.</p></header>
+
+<section class="module-section"><h2>Memory Hierarchy Route</h2><p style="color:#a4b3cc;font-size:13px;line-height:1.8">Computer systems use multiple storage layers with different speed, capacity, cost, and distance from the CPU. This is a simplified conceptual path, not a guarantee that every request visits every layer.</p>
+<div class="module-grid">
+<div class="module-card"><span class="tag">LEVEL 01 · FASTEST / SMALLEST</span><h3>CPU Registers</h3><p>Hold operands, addresses, and intermediate values currently needed by instructions.</p></div>
+<div class="module-card"><span class="tag">LEVEL 02</span><h3>CPU Cache (L1 / L2 / L3)</h3><p>Keeps copies of frequently or recently used data to reduce average access latency. Cache organization varies by CPU.</p></div>
+<div class="module-card"><span class="tag">LEVEL 03</span><h3>Main Memory (RAM)</h3><p>Stores active programs and working data. Volatile: contents are not retained after power is removed.</p></div>
+<div class="module-card"><span class="tag">LEVEL 04</span><h3>Virtual Memory</h3><p>An OS-managed virtual address space. Some pages may be backed by RAM or a storage page file; it is not a separate memory chip.</p></div>
+<div class="module-card"><span class="tag">LEVEL 05 · PERSISTENT</span><h3>SSD / HDD</h3><p>Non-volatile storage for files, applications, and operating-system data.</p></div>
+</div>
+<div class="flow"><span>Registers</span><b>↕</b><span>Cache</span><b>↕</b><span>RAM</span><b>↕</b><span>Virtual Memory</span><b>↕</b><span>SSD / HDD</span></div>
+<section class="module-section"><h2>How the layers differ</h2><table class="module-table"><tr><th>Layer</th><th>Typical role</th><th>Power-loss behavior</th></tr>
+<tr><td>Registers / Cache</td><td>Immediate CPU work</td><td>Volatile</td></tr><tr><td>RAM</td><td>Active working data</td><td>Volatile</td></tr><tr><td>Virtual memory</td><td>Address-space abstraction</td><td>OS-managed; backing may involve storage</td></tr><tr><td>SSD / HDD</td><td>Long-term files</td><td>Non-volatile</td></tr></table></section>
+<div class="note"><b>ROM / Firmware:</b> Non-volatile memory used for firmware and startup-related code. It is shown separately from the normal working-data path. HOT/WARM/COLD are SOMR software classifications, not physical memory chips.</div>
+<footer class="note">SOMR educational prototype: visual routes explain computer architecture. Hardware-level register/cache activity is not directly measured by this website.</footer>
+</main></body></html>

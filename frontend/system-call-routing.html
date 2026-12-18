@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOMR | System Call Routing</title><link rel="stylesheet" href="style.css?v=4"></head>
+<body><main class="module-wrap">
+<div class="module-top"><a href="index.html">← BACK TO COMMAND CENTER</a><span class="version-tag">SOMR v0.7</span></div>
+<header class="module-hero"><span class="eyebrow">OPERATING SYSTEM INTERFACE</span><h1>System Call Routing</h1><p>Follow the controlled path from a user application to operating-system services and back.</p></header>
+
+<section class="module-section"><h2>What is a System Call?</h2><p style="color:#a4b3cc;line-height:1.8;font-size:13px">A system call is a controlled interface through which a user-mode program requests a service from the operating system kernel, such as file access, process management, or memory management.</p>
+<div class="flow"><span>User Application</span><b>→</b><span>API / Library</span><b>→</b><span>System Call Interface</span><b>→</b><span>Kernel</span><b>→</b><span>Hardware / Driver</span></div></section>
+<section class="module-section"><h2>Routing Stages</h2><div class="module-grid">
+<div class="module-card"><span class="tag">STAGE 01</span><h3>Application Request</h3><p>The program requests an operating-system service using a supported API or system-call wrapper.</p></div>
+<div class="module-card"><span class="tag">STAGE 02</span><h3>Mode Transition</h3><p>The CPU enters the kernel's controlled execution path. The OS validates the request and its parameters.</p></div>
+<div class="module-card"><span class="tag">STAGE 03</span><h3>Kernel Service</h3><p>The kernel performs or coordinates the requested operation, possibly involving a driver or filesystem.</p></div>
+<div class="module-card"><span class="tag">STAGE 04</span><h3>Return to Application</h3><p>A result or error status is returned; the application continues in user mode.</p></div>
+</div></section>
+<section class="module-section"><h2>Common System Call Categories</h2>
+<table class="module-table"><tr><th>Category</th><th>Purpose</th><th>Example concept</th></tr>
+<tr><td>Process control</td><td>Create, execute, or end processes</td><td>Process creation / exit</td></tr>
+<tr><td>File management</td><td>Open, read, write, close files</td><td>File read request</td></tr>
+<tr><td>Memory management</td><td>Map or manage virtual memory</td><td>Memory mapping</td></tr>
+<tr><td>Device management</td><td>Communicate with devices through OS drivers</td><td>Device I/O</td></tr>
+<tr><td>Communication</td><td>Exchange data between processes or systems</td><td>Socket operations</td></tr></table>
+<div class="note">Exact system-call names and mechanisms depend on the operating system. This page describes the general OS concept; it does not trace live kernel calls from your PC.</div></section>
+<footer class="note">SOMR educational prototype: visual routes explain computer architecture. Hardware-level register/cache activity is not directly measured by this website.</footer>
+</main></body></html>
